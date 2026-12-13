@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício Módulo 23 — Perfil com AJAX &amp; Exceções</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+    <main class="container">
+        <header class="card-capa">
+            <img class="capa-img" src="./images/capa.jpg" alt="Imagem de capa do perfil">
+            <div class="perfil-topo">
+                <img id="avatar" class="avatar-img" src="./images/foto.jpg" alt="Foto de perfil">
+                <div class="identidade">
+                    <span class="selo">AJAX • FETCH API • TRY / CATCH</span>
+                    <h1 id="nome-usuario">Rachel Coeli</h1>
+                    <p id="login-usuario">@rachelcoelism</p>
+                </div>
+            </div>
+        </header>
+
+        <section class="busca-box" aria-label="Buscar perfil via AJAX">
+            <form id="form-usuario" class="form-busca">
+                <label for="usuario-github">Usuário do GitHub</label>
+                <div class="linha-acao">
+                    <input
+                        type="text"
+                        id="usuario-github"
+                        name="usuario"
+                        value="rachelcoelism"
+                        placeholder="Ex.: rachelcoelism"
+                    >
+                    <button type="submit" id="btn-buscar">Buscar via AJAX</button>
+                </div>
+                <p id="status-mensagem" class="status-msg" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="dados-grid" aria-label="Dados carregados via requisição AJAX">
+            <article class="info-card">
+                <h2>Biografia</h2>
+                <p id="bio-usuario">
+                    Designer em transição para Front-End e UI. Busque ou atualize os dados via requisição AJAX.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <h2>Localização</h2>
+                <p id="localizacao-usuario">Brasil</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Repositórios Públicos</h2>
+                <p id="repos-usuario">0</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Seguidores</h2>
+                <p id="seguidores-usuario">0</p>
+            </article>
+        </section>
+
+        <footer class="rodape-acao">
+            <a id="link-perfil" href="https://github.com/rachelcoelism" target="_blank" rel="noopener noreferrer" class="btn-link">
+                Abrir perfil no GitHub
+            </a>
+        </footer>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./jquery.mask.min.js"></script>
+    <script src="./main.js"></script>
+</body>
+
+</html>
